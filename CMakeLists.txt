@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.16)
+project(eulerpool VERSION 1.0.0 LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+find_package(CURL REQUIRED)
+add_library(eulerpool INTERFACE)
+target_include_directories(eulerpool INTERFACE ${CMAKE_CURRENT_SOURCE_DIR}/include)
+target_link_libraries(eulerpool INTERFACE CURL::libcurl)
