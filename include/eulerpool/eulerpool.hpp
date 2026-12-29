@@ -31,6 +31,7 @@
 #include "eulerpool/resources/funds.hpp"
 #include "eulerpool/resources/government.hpp"
 #include "eulerpool/resources/ice_swap.hpp"
+#include "eulerpool/resources/identifiers.hpp"
 #include "eulerpool/resources/index.hpp"
 #include "eulerpool/resources/institutional.hpp"
 #include "eulerpool/resources/interest_rates.hpp"
@@ -92,6 +93,7 @@ public:
         , funds(http_)
         , government(http_)
         , iceSwap(http_)
+        , identifiers(http_)
         , index(http_)
         , institutional(http_)
         , interestRates(http_)
@@ -153,6 +155,7 @@ public:
     Funds funds;
     Government government;
     IceSwap iceSwap;
+    Identifiers identifiers;
     Index index;
     Institutional institutional;
     InterestRates interestRates;

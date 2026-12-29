@@ -9,6 +9,7 @@
 #include <cctype>
 #include <iomanip>
 #include <sstream>
+#include <vector>
 
 namespace eulerpool {
 
@@ -91,7 +92,7 @@ private:
             std::string auth = "Authorization: Bearer " + api_key_;
             headers = curl_slist_append(headers, "Accept: application/json");
             headers = curl_slist_append(headers, auth.c_str());
-            headers = curl_slist_append(headers, "User-Agent: eulerpool-cpp/1.0.0");
+            headers = curl_slist_append(headers, "User-Agent: eulerpool-cpp/1.1.0");
             curl_easy_setopt(curl, CURLOPT_URL, url.c_str());
             curl_easy_setopt(curl, CURLOPT_HTTPHEADER, headers);
             curl_easy_setopt(curl, CURLOPT_WRITEFUNCTION, curl_write);

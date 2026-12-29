@@ -17,11 +17,6 @@ public:
         return client_.get(std::string("/singapore/acra"));
     }
 
-    /// SGX Announcements API
-    std::string announcements() {
-        return client_.get(std::string("/singapore/announcements"));
-    }
-
     /// SGX Corporate Actions API
     std::string corporateActions() {
         return client_.get(std::string("/singapore/corporate-actions"));

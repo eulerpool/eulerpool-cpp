@@ -9,11 +9,6 @@ class Shipping {
 public:
     explicit Shipping(HttpClient& client) : client_(client) {}
 
-    /// Cargo Movements
-    std::string cargoes() {
-        return client_.get(std::string("/shipping/cargoes"));
-    }
-
     /// Ports
     std::string ports() {
         return client_.get(std::string("/shipping/ports"));

@@ -57,11 +57,6 @@ public:
         return client_.get(std::string("/alternative/social-mentions/") + url_encode(ticker));
     }
 
-    /// StockTwits Sentiment API
-    std::string stocktwits(const std::string& ticker) {
-        return client_.get(std::string("/alternative/stocktwits/") + url_encode(ticker));
-    }
-
     /// Superinvestor Holdings API
     std::string superinvestorsHoldings(const std::string& slug) {
         return client_.get(std::string("/alternative/superinvestors/holdings/") + url_encode(slug));
